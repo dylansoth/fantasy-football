@@ -1,90 +1,90 @@
 [
     {
-        "name": "Mitch Wishnowsky",
-        "team": "SF",
-        "punts": 7,
-        "punt_yards": 345,
-        "inside_20": 3,
+        "name": "Tress Way",
+        "team": "WAS",
+        "punts": 8,
+        "punt_yards": 385,
+        "inside_20": 7,
         "inside_10": 3,
-        "touchbacks": 2,
+        "touchbacks": 1,
         "blocked": 0,
-        "fantasy_score": 20.8
+        "fantasy_score": 29.4
     },
     {
         "name": "Logan Cooke",
         "team": "JAX",
-        "punts": 8,
-        "punt_yards": 371,
-        "inside_20": 2,
-        "inside_10": 1,
-        "touchbacks": 1,
-        "blocked": 0,
-        "fantasy_score": 18.34
-    },
-    {
-        "name": "Johnny Hekker",
-        "team": "CAR",
-        "punts": 4,
-        "punt_yards": 193,
+        "punts": 5,
+        "punt_yards": 223,
         "inside_20": 3,
         "inside_10": 3,
         "touchbacks": 0,
         "blocked": 0,
-        "fantasy_score": 16.72
+        "fantasy_score": 17.92
     },
     {
         "name": "Corey Bojorquez",
         "team": "CLE",
-        "punts": 8,
-        "punt_yards": 388,
+        "punts": 6,
+        "punt_yards": 281,
         "inside_20": 1,
-        "inside_10": 1,
-        "touchbacks": 2,
+        "inside_10": 0,
+        "touchbacks": 1,
         "blocked": 0,
-        "fantasy_score": 16.52
+        "fantasy_score": 11.74
     },
     {
         "name": "A.J. Cole",
         "team": "LV",
-        "punts": 3,
-        "punt_yards": 138,
-        "inside_20": 3,
-        "inside_10": 3,
-        "touchbacks": 0,
-        "blocked": 0,
-        "fantasy_score": 14.52
-    },
-    {
-        "name": "Bryan Anger",
-        "team": "DAL",
-        "punts": 5,
-        "punt_yards": 244,
-        "inside_20": 0,
-        "inside_10": 0,
-        "touchbacks": 2,
-        "blocked": 0,
-        "fantasy_score": 7.76
-    },
-    {
-        "name": "Tress Way",
-        "team": "WAS",
-        "punts": 3,
-        "punt_yards": 148,
+        "punts": 6,
+        "punt_yards": 281,
         "inside_20": 1,
         "inside_10": 0,
         "touchbacks": 2,
         "blocked": 0,
-        "fantasy_score": 5.42
+        "fantasy_score": 10.74
+    },
+    {
+        "name": "Johnny Hekker",
+        "team": "CAR",
+        "punts": 5,
+        "punt_yards": 258,
+        "inside_20": 1,
+        "inside_10": 0,
+        "touchbacks": 2,
+        "blocked": 0,
+        "fantasy_score": 9.82
+    },
+    {
+        "name": "Bryan Anger",
+        "team": "DAL",
+        "punts": 4,
+        "punt_yards": 191,
+        "inside_20": 2,
+        "inside_10": 0,
+        "touchbacks": 1,
+        "blocked": 0,
+        "fantasy_score": 9.64
     },
     {
         "name": "Ryan Stonehouse",
         "team": "TEN",
-        "punts": 5,
-        "punt_yards": 223,
+        "punts": 4,
+        "punt_yards": 176,
         "inside_20": 0,
         "inside_10": 0,
-        "touchbacks": 1,
-        "blocked": 1,
-        "fantasy_score": 4.92
+        "touchbacks": 0,
+        "blocked": 0,
+        "fantasy_score": 7.04
+    },
+    {
+        "name": "Mitch Wishnowsky",
+        "team": "SF",
+        "punts": 4,
+        "punt_yards": 185,
+        "inside_20": 0,
+        "inside_10": 0,
+        "touchbacks": 2,
+        "blocked": 0,
+        "fantasy_score": 5.4
     }
 ]
